@@ -1,0 +1,355 @@
+
+=========
+Interview Questions Veera=======
+
+1. How do you pass parameters between stages in a Jenkins declarative pipeline?
+
+2. What is an agent in Jenkins? How do you configure a pipeline to run on a specific agent?
+
+3. Explain how you use shared libraries in Jenkins.
+
+4. Have you handled parallel execution in a pipeline? How and why?
+
+5. How do you implement approval gates in a Jenkins pipeline (e.g., manual approval before production)?
+
+6. What is the difference between rebase and merge? Which one do you prefer in CI/CD workflows?
+
+7. How do you manage version control for infrastructure (Terraform/Ansible) in Git?
+
+8. How do you trigger a pipeline based on a Git tag push instead of a branch commit?
+
+9. Have you used Git hooks or automation to enforce commit message standards?
+
+10. How do you manage sensitive variables and secrets in Terraform?
+
+11. What happens if someone manually changes infra outside of Terraform? How do you detect and fix it?
+
+12. What is the difference between terraform taint and terraform import?
+
+13. How do you organize Terraform code for a multi-environment setup (dev/stage/prod)?
+
+14. What is the difference between an Azure Resource Group and AWS VPC?
+
+15. How do you automate the provisioning of a virtual machine using Terraform on Azure (or EC2 on AWS)?
+
+16. What is Azure DevOps YAML pipeline? How do you structure it for multi-stage deployment?
+
+17. Explain the role of Azure Service Principal and how it is used in DevOps pipelines.
+
+18. What cloud-native monitoring/logging solutions have you worked with (e.g., Azure Monitor, AWS CloudWatch)?
+
+19. You have a containerized app running fine locally but failing on Jenkins – what steps do you take to debug it?
+
+20. How do you use Kubernetes probes (liveness/readiness)? Why are they important?
+
+21. How do you do Helm-based deployments in Kubernetes?
+
+22. What’s the difference between StatefulSet and Deployment in Kubernetes?
+
+23. How do you store and access persistent data inside a Kubernetes pod?
+
+24. How do you audit and rotate credentials stored in DevOps tools?
+
+25. What is your approach to shift-left testing in a DevOps pipeline?
+
+26. What tools have you used for vulnerability scanning (e.g., Trivy, Aqua, etc.)?
+
+27. How do you enable RBAC in Kubernetes or IAM in Azure/AWS to limit access to resources?
+
+28. What is your method for post-deployment monitoring and alerts in a production environment?
+
+==============
+
+50 scenario-based DevOps interview questions by DecodeWithAvyay to crack your DevOps Dream Job..
+📌 1. Kubernetes (K8s)
+You're noticing that pods in your cluster are crashing repeatedly. How would you troubleshoot this?
+
+
+How do you perform a rolling update in Kubernetes without downtime?
+
+
+A pod is stuck in Pending state. What steps would you take to investigate?
+
+
+You need to expose an internal microservice to the outside world. What Kubernetes object would you use?
+
+
+What would you do if a deployment keeps creating pods, but they get killed due to an out-of-memory error?
+
+
+How can you restrict resource usage per namespace?
+
+
+You need blue-green deployments in Kubernetes. How would you set it up?
+
+
+How do you handle secrets securely in Kubernetes?
+
+
+One of your nodes goes down. How does Kubernetes handle pod rescheduling?
+
+
+How do you autoscale your application pods based on CPU and memory usage?
+
+
+
+🐳 2. Docker
+Your Docker container exits immediately after running. How would you troubleshoot this?
+
+
+How do you reduce the size of a Docker image in production?
+
+
+You've built an image on your machine but can’t run it on another environment. What could be the issue?
+
+
+How would you handle multi-stage builds for optimizing container size?
+
+
+Explain how to debug a container that fails to start in production.
+
+
+What’s the difference between COPY and ADD in a Dockerfile? When would you use each?
+
+
+You need a persistent volume for your container. How would you achieve that?
+
+
+A containerized app has a memory leak. How do you analyze it?
+
+
+How would you secure a Docker container for production deployment?
+
+
+How do you update running Docker containers with zero downtime?
+
+
+
+⚙️ 3. Jenkins (CI/CD)
+Your Jenkins pipeline fails intermittently. How would you troubleshoot it?
+
+
+How do you secure sensitive credentials in Jenkins pipelines?
+
+
+You need to set up a pipeline that builds, tests, and deploys on every PR. How do you design it?
+
+
+Jenkins job is stuck in the queue. What steps do you take to resolve it?
+
+
+What’s your approach to creating reusable pipeline code across multiple projects?
+
+
+Jenkins is failing builds due to too many workspaces. How do you handle this?
+
+
+How would you implement approval-based manual deployments using Jenkins?
+
+
+Explain a real-world use case for parallel stages in a Jenkins pipeline.
+
+
+How do you integrate Jenkins with GitHub/GitLab for automated PR builds?
+
+
+A Jenkins agent fails to connect to the controller. What troubleshooting steps would you follow?
+
+
+
+📦 4. Terraform / Infrastructure as Code
+You're applying a Terraform change and it wants to destroy a critical resource. What do you do?
+
+
+How do you manage multiple environments (dev/stage/prod) in Terraform?
+
+
+How do you resolve a Terraform state file conflict?
+
+
+What steps would you take to roll back a bad Terraform deployment?
+
+
+How would you use Terraform modules in a large-scale project?
+
+
+How do you securely store and manage secrets in Terraform?
+
+
+Terraform apply failed midway—how do you recover?
+
+
+How do you handle drift detection in Terraform-managed infrastructure?
+
+
+How would you execute a partial resource update using Terraform?
+
+
+What’s your approach to versioning infrastructure with Terraform?
+
+
+
+☁️ 5. Cloud (AWS / Azure / GCP)
+Your cloud costs have spiked suddenly. How do you investigate the root cause?
+
+
+You’ve deployed an app to AWS EC2, but it’s not reachable. What’s your debugging process?
+
+
+How do you manage access and permissions for DevOps teams using IAM?
+
+
+An S3 bucket was accidentally deleted. How do you prevent this from happening again?
+
+
+Explain how you'd implement a highly available architecture in the cloud.
+
+
+What strategies do you use for zero-downtime deployments in cloud environments?
+
+
+Your auto-scaling group didn’t scale even though CPU was high. What might be wrong?
+
+
+How do you automate cloud resource provisioning for a multi-cloud strategy?
+
+
+You need to monitor application performance in production. What cloud-native tools would you use?
+
+
+A production load balancer is sending traffic to unhealthy instances. How do you fix this?
+
+
+
+
+
+
+
+===================
+Deloitte DevOps Interview Questions– ©Copied! Round 1 – Technical Screening & Troubleshooting
+
+📍 Target Roles: DevOps Engineer, SRE, Cloud Engineer
+
+
+
+1. Describe a situation where you had to troubleshoot a technical issue under a tight deadline. What methodology did you follow? 
+
+2. Scenario: “Your CI build fails with ‘dependency not found.’ Outline your investigation steps.” 
+
+3. You notice intermittent 502 errors during canary deployment. How will you identify the root cause?
+
+4. CI/CD pipeline takes 40+ minutes. What optimizations would you apply?
+
+System Design & Architecture
+
+5. Design a highly available logging/monitoring system for 100+ microservices across 3 regions.
+
+6. How would you implement secure secret rotation (e.g., in Azure DevOps pipelines)?
+
+7. Your production AKS cluster is failing health checks randomly — how do you debug?
+
+8. Explain a rollback plan for a Kubernetes deployment using Terraform.
+
+9. How do you handle zero-downtime schema migrations for a stateful database?
+
+10. Design a cost-efficient nightly-reporting pipeline with 3-year log retention.
+
+Incident Response & On-the-Spot Thinking
+
+11. An Azure function is being throttled. How do you detect and mitigate it?
+
+12. You receive intermittent DNS resolution failures in cloud infra—what could be wrong?
+
+13. A critical end-user reports 10 sec latency spikes periodically — how do you root cause it?
+
+14. One pod shows high CPU usage without logs—what's your next step?
+
+15. Artifact uploads from Jenkins randomly fail—which layers do you investigate?
+
+
+Managerial & Behavioral
+
+16. Tell me about a time you resolved a production incident with stakeholder pressure.
+
+17. How do you prioritize when critical alerts pop up during an ongoing release?
+
+18. Describe conflict resolution when working with distributed Dev and Ops teams.
+
+19. Have you ever decided not to automate something? Explain your trade-offs. 
+
+20. What drives you to continue learning in cloud-native technologies?
+
+=========tcs==========
+1. Day to day activities as an AWS Admin
+2. Lamda is running every day... It's successfully running without any issue but no logs how to troubleshoot?
+3. Difference between Parameter Store vs Secret manager 
+4. How DRS works (Elastic Disaster Recovery)
+5. Static web hosting in S3 how it works?
+6 . Users are uploading data in S3... The S3 owner wanted to know who were all accessing the bucket.  Note - not to use S3 event notification.
+7. Compare terraform validate with terraform format
+8. Types of Terraform provisioners and use cases.
+9. What is the secured way of configuring credentials in GitHub or terraform workspace?
+10. Deep dive into DRS
+
+===============================================GANESAN======
+1. Day to day activities as an AWS Admin
+2. Lamda is running every day... It's successfully running without any issue but no logs how to troubleshoot?
+3. Difference between Parameter Store vs Secret manager 
+4. How DRS works (Elastic Disaster Recovery)
+5. Static web hosting in S3 how it works?
+6 . Users are uploading data in S3... The S3 owner wanted to know who were all accessing the bucket.  Note - not to use S3 event notification.
+7. Compare terraform validate with terraform format
+8. Types of Terraform provisioners and use cases.
+9. What is the secured way of configuring credentials in GitHub or terraform workspace?
+10. Deep dive into DRS
+
+================================================
+Hi Folks, 
+
+🚀 Attended an interview for a Cloud DevOps Engineer role recently.
+Sharing the questions I was asked — hope it helps others preparing too! 💻☁️💡
+
+1. Tell me about yourself.
+2. ⁠How your day to day activities as a DevOps Engineer.
+3. ⁠What are NAT gateway?
+4. ⁠What are pre-requisites to upgrade K8s cluster?
+5. ⁠What in PDB in K8s?
+6. ⁠Write a shell script on factorial of a number.
+7. ⁠Tell me about the VPC structure setup in your project.
+8. ⁠How is the CI/CD pipeline is setup in your project? What are the security tools integrated?
+9. ⁠How do you manage them? 
+10. ⁠Write a rough pipeline script for microservices architecture. 
+11. ⁠What is multi stage docker build?
+12. ⁠What are manifest files?
+13. ⁠What is Ansible Vault?
+14. ⁠How do we make a K8s cluster highly available? 
+15. ⁠What monitoring tools are setup ? Have you set the alerts and tell me some common errors you faced related to pod management..
+16. ⁠Write a terraform script for VPC architecture for production.
+17. ⁠How many objects can a S3 bucket can store?
+18. ⁠What are IAM roles and policies?
+19. ⁠⁠What are artifacts? 
+20. ⁠What are SATS and DATS?
+21. ⁠How do you find errors in the pipelines?
+22. ⁠What are Ansible Roles?
+23. Reason for Job Change?
+
+got it from one linkedin post - experienced role
+
+
+===========================
+CTS questions -
+
+1.Day to day tasks
+2.How did you reduce the sizes of docker images?
+3.Explain the CICD pipeline used
+4.What have you done in Kubernetes?
+5.How did you write deployment files w.r.t microservices in your project and how did you configure services and ingress?
+6.Did you configure Ingress and Egress rules?
+7.What have you done in Terraform and how did you do the integration?
+8.Difference between Terraform destroy and refresh command
+9.How to prevent someone from running terraform destroy or destroying the infra?
+10.How did you do cost optimization in your project?
+11.Write Python script to differentiate items in a list based on whether the item starts with a or b - [‘abc’, ‘vca’, ‘abc’. ‘bca’]
+12.What have you done in Ansible?
+13.If an Ansible playbook keeps running for 2-3 hours, what are your next steps?
+14.Ansible Tower?
